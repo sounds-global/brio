@@ -1,1 +1,12 @@
 /target
+
+# The per-machine Claude settings and the files `gortex init` writes for other assistants.
+.claude/settings.local.json
+.claude/skills/generated/
+.agents/
+.gemini/
+.opencode/
+.pi/
+.rules
+GEMINI.md
+opencode.json
